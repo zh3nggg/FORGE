@@ -50,4 +50,4 @@ Corrections, overlooked references, and more elegant proofs are especially welco
 
 You can also [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Choose a published family above the graph to switch maps. Unnamed points are local to each map. Source links open the corresponding project.
 
-The viewer uses [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/7d0842311b48a53d3cbf631e6bac30a8c99a0499/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The viewer uses [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

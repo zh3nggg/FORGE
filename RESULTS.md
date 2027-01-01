@@ -15,7 +15,7 @@ A guide describes a research question. Only results with a published source appe
 
 ## Published results
 
-The 25 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 29 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -27,23 +27,23 @@ The 25 summaries link to fixed revisions. Each project guide tracks subsequent w
 
 Which motions can occur for every elliptic orbit of the primaries?
 
-**[Oscillation in both time directions](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov/README.md)** · L · Claude
+**[Oscillation in both time directions](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov/README.md)** · L · Claude
 
 For each eccentricity 0 < e < 1, two equal primaries and a massless third body admit a spatial solution oscillating in both time directions. A bi-infinite list of crossing years can be prescribed if all gaps are sufficiently large.
 
-**[Oscillation inside a trapped open set](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/constraint/model-with-portal.md?plain=1#L13-L16)** · P · Claude
+**[Oscillation inside a trapped open set](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/constraint/model-with-portal.md?plain=1#L13-L16)** · P · Claude
 
 A four-dimensional symplectic model has parabolic infinity and a capture portal, yet an invariant open set contains an oscillatory state and no escaping state. This counterexample concerns the model. The corresponding planar three-body question remains open.
 
-**[The oscillatory set](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/constraint/README.md)** · L · Claude
+**[The oscillatory set](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/constraint/README.md)** · L · Claude
 
 Forward oscillatory states are nonempty and nowhere dense. Every one of them is a limit of states that escape. This leaves their Lebesgue measure open.
 
-**[A modified map with zero area](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/null-set/README.md?plain=1#L27-L62)** · L · Claude
+**[A modified map with zero area](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/null-set/README.md?plain=1#L27-L62)** · L · Claude
 
 Adding a delay far out on a return map can leave oscillatory speeds at every date while making the set of oscillatory launches have area zero. This statement concerns the modified map.
 
-**[A modified map with positive area](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/null-set/README.md?plain=1#L77-L99)** · P · Claude
+**[A modified map with positive area](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/null-set/README.md?plain=1#L77-L99)** · P · Claude
 
 A different area-preserving modification near infinity produces an oscillatory set of positive area. The control is on displacement in specified coordinates, with no derivative bound.
 
@@ -51,27 +51,35 @@ A different area-preserving modification near infinity produces an oscillatory s
 
 How much freedom is left after prescribing location or time spent on excursions?
 
-**[Tracking cumulative occupation](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/tracking.md?plain=1#L24-L70)** · L · GPT
+**[Tracking cumulative occupation](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/tracking.md?plain=1#L24-L70)** · L · GPT
 
 Every nondecreasing 1-Lipschitz target starting at zero can be followed with error O(√T). For equal sharing this order is unavoidable. At the three dimension lower bounds, 3/5, 8/5 and 6/5, the corresponding tracking sets have non-σ-finite Hausdorff measure.
 
-**[Dimension at a fixed date](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/dimension.md)** · L · GPT
+**[Optimal errors for specified observations](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/history-criteria.md?plain=1#L27-L64)** · L · GPT
+
+An increment constraint gives the exact asymptotic error for arbitrary past and future requests. For successive windows [aₙ, bₙ] tending to infinity with bₙ < aₙ₊₁, the minimax error is limsup bₙ/(bₙ + aₙ₊₁). Every nonempty continuum in the unit square occurs as a joint limit set.
+
+**[Dimension at a fixed date](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/dimension.md)** · L · GPT
 
 At each date the forward oscillatory set has Hausdorff dimension greater than 8/5 in every open patch meeting its closure. The global two-sided bound exceeds 6/5. Launch speeds just below the critical speed have a local bound above 3/5.
 
-**[Prescribed time fractions](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/profiles.md)** · L · GPT
+**[Prescribed time fractions](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/profiles.md)** · L · GPT
 
 The fractions of time spent on distant slow excursions can be specified independently in the past and future. For each eccentricity one exponent s > 3/5 works for all target fractions, giving bounds s, 1 + s and 2s in the three settings.
 
-**[Local families and whole windows](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/local-families.md?plain=1#L35-L52)** · L · GPT
+**[Local families and whole windows](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/local-families.md?plain=1#L35-L52)** · L · GPT
 
 Every nonempty relative patch of one compact family supports independent past and future fractions. A common residual set also realises prescribed profiles along whole observation windows. The subsequence may depend on the target and the calendar.
 
-**[A common frontier for six kinds of motion](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/boundary.md)** · L · GPT
+**[Two rates of occupation discrepancy](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/tracking-scales.md?plain=1#L41-L80)** · L · GPT
+
+A launch-line dimension bound strictly above 3/5 permits errors of order √(T log T) for any target and log T for a single preferred end. A product inequality explains the cost under a power bound on parameter cylinders.
+
+**[A common frontier for six kinds of motion](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/boundary.md)** · L · GPT
 
 The four directed escape classes, bounded motion and oscillation share one frontier in each state plane. Every nonempty proper union of the six classes has that same frontier.
 
-**[Bounded motions on two frontiers](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/sitnikov-geometry/dimension.md)** · L · GPT
+**[Bounded motions on two frontiers](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/sitnikov-geometry/dimension.md)** · L · GPT
 
 Near critical speed at each fixed launch date, the bounded speeds on both frontiers have dimension greater than 3/5. The first excursion can be arbitrarily high, with a uniform height cap after the first return.
 
@@ -79,39 +87,47 @@ Near critical speed at each fixed launch date, the bounded speeds on both fronti
 
 Which pairs of past and future motions persist across models?
 
-**[Sixteen combinations for axial systems](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/general-primaries/README.md)** · L · Claude
+**[Recovering the periodic law](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/hearing/README.md?plain=1#L25-L32)** · P · Claude
+
+The entire critical launch speed curve determines the periodic law near each constant and locally at each point of an open dense set. Global uniqueness remains open.
+
+**[Sixteen combinations for axial systems](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/general-primaries/README.md)** · L · Claude
 
 Under the specified positivity, regularity, size, symmetry and half-period tilt conditions on the periodic law of the primaries, all sixteen pairs of final motions occur. The applications include the Sitnikov problem and the stated range of regular polygons.
 
-**[A shape that forces escape](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/parabolic-encounters/README.md?plain=1#L15-L20)** · C\* · Claude
+**[A shape that forces escape](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/parabolic-encounters/README.md?plain=1#L15-L20)** · C\* · Claude
 
 Under hypothesis (G), for sufficiently large angular momentum at fixed negative energy, one inner shape near the prograde circle allows every parabolic arrival to escape, regardless of phase. Grade C* records the reformulation of estimates from earlier proofs and one required extension.
 
-**[Three positive masses in the plane](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/equal-masses/README.md?plain=1#L142-L199)** · C · Claude
+**[Three positive masses in the plane](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/equal-masses/README.md?plain=1#L142-L199)** · C · Claude
 
 For arbitrary positive masses, a fixed negative energy and sufficiently large total angular momentum, the argument gives sixteen pairs of final motions subject to five external hypotheses. Those inputs and the planar conclusion remain conditional.
 
-**[A local test for transparent scattering](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/rigidity/README.md?plain=1#L83-L99)** · P · Claude
+**[A local test for transparent scattering](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/rigidity/README.md?plain=1#L83-L99)** · P · Claude
 
 At fixed mean and under a C³ bound, a transparent periodic primary law sufficiently close to a constant must be constant. The conclusion is local.
 
-**[Capture at every phase near a retrograde circle](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/parabolic-encounters/retrograde.md?plain=1#L11-L17)** · C\* · Claude
+**[Capture at every phase near a retrograde circle](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/parabolic-encounters/retrograde.md?plain=1#L11-L17)** · C\* · Claude
 
 For large angular momentum, one inner shape near the retrograde circle would capture every incoming parabolic visitor. This is conditional on estimates (G′) for retrograde motion. The adaptation has yet to be proved in full.
 
-**[A mean exchange formula](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/parabolic-encounters/mean.md?plain=1#L26-L49)** · P · Claude
+**[A mean exchange formula](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/parabolic-encounters/mean.md?plain=1#L26-L49)** · P · Claude
 
 For nearby circle-fibred hypersurfaces satisfying the equal-action hypotheses, the second-order mean separation in a fixed chart is a weighted sum of Poisson brackets of harmonics. The abstract index count has further hypotheses.
 
-**[Shadowing near infinity](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/lean/ThreeBody/SoftShadowing.lean#L200-L209)** · L · Claude
+**[Shadowing near infinity](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/lean/ThreeBody/SoftShadowing.lean#L200-L209)** · L · Claude
 
 Crossing and nesting hypotheses permit oscillatory trajectories even with tangencies. In an abstract parabolic model, additional assumptions give a section dimension of codimension at most one.
 
-**[The topology of encounter phases](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/projects/parabolic-encounters/topology.md?plain=1#L17-L29)** · P · Claude
+**[The topology of encounter phases](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/parabolic-encounters/topology.md?plain=1#L17-L29)** · P · Claude
 
 For arbitrary positive masses and sufficiently large angular momentum at fixed negative energy, some inner shape has a phase circle that cannot split into just one escape arc, one capture arc and two parabolic phases.
 
-**[A zero forced by symmetry](https://github.com/zh3nggg/troika-three-body/blob/7d0842311b48a53d3cbf631e6bac30a8c99a0499/lean/ThreeBody/HopfObstruction.lean#L138-L158)** · L · Claude
+**[A mean-square law](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/projects/hearing/README.md?plain=1#L15-L17)** · P · Claude
+
+The time average of the squared critical speed equals twice the mean depth of the potential. For a launch from the plane this gives 4 in normalised Sitnikov units at every eccentricity.
+
+**[A zero forced by symmetry](https://github.com/zh3nggg/troika-three-body/blob/ac21f4fab9be56237e21a6f8d3f21f819ee2ddc5/lean/ThreeBody/HopfObstruction.lean#L138-L158)** · L · Claude
 
 Equivariance over the Hopf fibration forces each nonconstant Fourier coefficient to vanish somewhere. The point of vanishing can depend on the harmonic.
 
