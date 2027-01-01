@@ -1,6 +1,6 @@
 # Results by project
 
-[FORGE](README.md) · [Download the interactive overview](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) · [Research map](https://zh3nggg.github.io/troika-three-body/#research/tracking)
+[FORGE](README.md) · [Download the interactive overview](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) · [Research maps](https://zh3nggg.github.io/FORGE/)
 
 ## Four research families
 
@@ -11,11 +11,11 @@
 | [**ODDS**](https://github.com/zh3nggg/odds-information) | Probability and information | [Extremal posterior distributions](https://github.com/zh3nggg/odds-information/blob/main/projects/information/guide.md) |
 | [**MATCH**](https://github.com/zh3nggg/match-combinatorics) | Discrete mathematics | [Prescribed data on cycles](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/cyclic-assignments/guide.md) · [Rank and the cost of exchange](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/rank-and-cost/guide.md) |
 
-A guide describes a research question. Only results with a published source appear below. The summaries within each project follow their research assessment, highest first. Verification is listed separately. Access to a private guide requires repository access.
+A guide describes a research question. Only results with a published source appear below. The summaries within each project follow their research assessment, highest first. Verification is listed separately.
 
 ## Published results
 
-The 22 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 25 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -128,6 +128,26 @@ When do flat surfaces and the plane have the same low spectral data for optimisa
 **[Simultaneous spectral comparison on flat manifolds](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/4a03644c3ca5d579db8565cd3485ba06c0c691a8/projects/flat-domains/flat-containers.md?plain=1#L31-L42)** · P · GPT
 
 In dimension D ≥ 2, one replacement of a given volume fits inside a cube and has no larger Dirichlet eigenvalue at any of the first k indices. For a flat unitary bundle of rank d, the required side grows at most as ⌈k/d⌉^((D−1)/D) at fixed volume. The comparison extends to complete flat manifolds with sufficiently large injectivity radius. The Lean supplement checks selected implications.
+
+### [ODDS](https://github.com/zh3nggg/odds-information)
+
+[Research map](https://zh3nggg.github.io/odds-information/#research/equality) · [Lean imports](https://zh3nggg.github.io/odds-information/#lean/Odds.OddAdd.Compact) · [Claims register](https://github.com/zh3nggg/odds-information/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/odds-information/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/odds-information/blob/main/CORRECTIONS.md)
+
+#### [Extremal posterior distributions](https://github.com/zh3nggg/odds-information/blob/main/projects/information/guide.md)
+
+How much disagreement can a common prior support?
+
+**[Equality for odd populations](https://github.com/zh3nggg/odds-information/blob/33eebba353557b892ad916cd6bf94e74c0456af3/projects/information/odd.tex#L76-L94)** · L · GPT
+
+For n = 2m + 1 ≥ 5, put q = min(p, 1 − p). The largest expected population variance of calibrated reports equals p(1 − p)/4 precisely at q = 0, at k/[n((m−1)k+1)] for positive integers k, and on [1/(n(m−1)), 1/2]. Every equality case has a finite model.
+
+**[Three reports at every prior](https://github.com/zh3nggg/odds-information/blob/33eebba353557b892ad916cd6bf94e74c0456af3/projects/information/odd.tex#L105-L116)** · L · GPT
+
+Writing q = min(p, 1 − p), the maximum is (2q/9)(1 − (2q/(1 + q))²) for q ≤ 1/3 and p(1 − p)/4 above 1/3. The choice of information is unrestricted.
+
+**[The exact gap near either endpoint](https://github.com/zh3nggg/odds-information/blob/33eebba353557b892ad916cd6bf94e74c0456af3/projects/information/odd.tex#L97-L103)** · L · GPT
+
+For n = 2m + 1 ≥ 5 and q = min(p, 1 − p) ≤ 1/(mn), subtract p(1 − p)(1 − mnq)² / [4n²(1 + mq)²] from the general bound p(1 − p)/4 to get the exact maximum.
 
 ### [MATCH](https://github.com/zh3nggg/match-combinatorics)
 

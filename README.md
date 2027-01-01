@@ -2,7 +2,7 @@
 
 *Formalization, Open Research and Generative Exploration*
 
-**[Results by project](RESULTS.md)** · **[Download the interactive overview](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html)** · [TROIKA](https://github.com/zh3nggg/troika-three-body) · [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra) · [ODDS](https://github.com/zh3nggg/odds-information) · [MATCH](https://github.com/zh3nggg/match-combinatorics)
+**[Results by project](RESULTS.md)** · **[Interactive overview](https://zh3nggg.github.io/FORGE/)** · [TROIKA](https://github.com/zh3nggg/troika-three-body) · [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra) · [ODDS](https://github.com/zh3nggg/odds-information) · [MATCH](https://github.com/zh3nggg/match-combinatorics)
 
 This is a collection of mathematical work carried out using the leftover quota from my Claude and ChatGPT subscriptions. Problems are selected through a rigorous process of personal whim, with occasional lapses in mathematical taste.
 
@@ -44,8 +44,10 @@ Corrections, overlooked references, and more elegant proofs are especially welco
 
 ## Explore the collection
 
-[![FORGE research families and map](overview.svg)](RESULTS.md)
+[![FORGE research families and map](overview.svg)](https://zh3nggg.github.io/FORGE/)
 
-[Read the results on GitHub](RESULTS.md) or [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Choose a published family above the graph to switch maps. Unnamed points are local to each map. Source links open the corresponding project.
+[Open the research and Lean maps](https://zh3nggg.github.io/FORGE/) · [Browse the results](https://zh3nggg.github.io/FORGE/#results) · [Read the list on GitHub](RESULTS.md)
+
+You can also [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Choose a published family above the graph to switch maps. Unnamed points are local to each map. Source links open the corresponding project.
 
 The viewer uses [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/7d0842311b48a53d3cbf631e6bac30a8c99a0499/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
