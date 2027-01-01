@@ -10,13 +10,13 @@
 | [**PRISM**](https://github.com/zh3nggg/prism-geometry-and-spectra) | Geometry and spectra | [Yang inequalities](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/yang-inequalities/guide.md) · [Area spectra and inverse problems](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/area-spectrum/guide.md) · [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md) · [Periodic orbits and common contacts](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/periodic-orbits/guide.md) · [Convex interpolation](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/convex-interpolation/guide.md) · [Counting modes](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/mode-counts/guide.md) |
 | [**ODDS**](https://github.com/zh3nggg/odds-information) | Probability and information | [Extremal posterior distributions](https://github.com/zh3nggg/odds-information/blob/main/projects/information/guide.md) |
 | [**MATCH**](https://github.com/zh3nggg/match-combinatorics) | Discrete mathematics | [Prescribed data on cycles](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/cyclic-assignments/guide.md) · [Rank and the cost of exchange](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/rank-and-cost/guide.md) |
-| [**GRAIL**](https://github.com/zh3nggg/grail-spacetime) | Gravitation | [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/projects/plane-waves/order.md) |
+| [**GRAIL**](https://github.com/zh3nggg/grail-spacetime) | Gravitation | [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#plane-waves) · [Optical focusing](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#optical-focusing) · [Averaged energy](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#averaged-energy) |
 
 A guide describes a research question. Only results with a published source appear below. The summaries within each project follow their research assessment, highest first. Verification is listed separately.
 
 ## Published results
 
-The 39 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 47 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -222,12 +222,52 @@ With three or five positions left vacant in an odd cyclic group, a divisor test 
 
 [Research map](https://zh3nggg.github.io/grail-spacetime/#research/order) · [Lean imports](https://zh3nggg.github.io/grail-spacetime/#lean/Grail.Order.Rigidity) · [Claims register](https://github.com/zh3nggg/grail-spacetime/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/grail-spacetime/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/grail-spacetime/blob/main/CORRECTIONS.md)
 
-#### [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/projects/plane-waves/order.md)
+#### [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#plane-waves)
 
 Does causal order on complete sheets determine the metric?
 
-**[Can three sheets determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/23172018b6f9bff02620917c7fffd69eec191733/projects/plane-waves/order.md?plain=1#L1)** · L · GPT
+**[Can three sheets determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/plane-waves/order.md?plain=1#L1)** · L · GPT
 
 In n transverse dimensions, a causal-order isomorphism on a calibrated array of n + 1 complete sheets extends uniquely to a spacetime isometry. Three sheets suffice in four dimensions. The comparisons are exact.
+
+**[How many emitters determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/plane-waves/arrays.md?plain=1#L1)** · L · GPT
+
+Five suitably placed lines distinguish plane waves with critical error powers seven and five. Dense emission phases and protocol-dependent matching. Critical errors allow ambiguity.
+
+#### [Optical focusing](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#optical-focusing)
+
+When do sampled data force focusing or determine shear?
+
+**[Which endpoint samples force focusing?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/optics/sampling.md?plain=1#L1)** · L · GPT
+
+A two-sided covering test characterises when sampled trace integrals force focusing. Continuous nonzero symmetric tidal fields. A local bound on the negative trace changes the covering criterion.
+
+**[Which sampled eigenvalues force conjugate points?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/optics/ranks.md?plain=1#L1)** · L · GPT
+
+A classification by spectral rank and six types of control determines when sampled data force conjugate points. Rank counts multiplicity in decreasing order. The weak threshold retains the common-kernel condition.
+
+**[How much shear can a short window hide?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/optics/windows.md?plain=1#L1)** · L · GPT
+
+Sharp short-window shear bounds and an exact feasibility test for joint readings. Vacuum plane waves with a common vertex per list. The fixed-span witness bounds are paper corollaries.
+
+#### [Averaged energy](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#averaged-energy)
+
+What do timelike observers constrain along light rays?
+
+**[What can timelike observers recover from a conserved shell?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/energy/shells.md?plain=1#L1)** · L · GPT
+
+Sharp shell growth costs and recovery from six velocities, or five in the trace-free class. Fixed-thickness shells in the stated class. Recovery uses unbounded orders with prescribed shifts and all parallel lines for each velocity.
+
+**[How fast may a tube around a light ray narrow?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/energy/tubes.md?plain=1#L1)** · L · GPT
+
+In a fixed Brinkmann chart the aperture admits a sharp two-point test for forcing focusing on the generic axis. For positive, even, nonincreasing widths the criterion is unbounded R²W(R). The Einstein source obeys one of two stipulated timelike sampling bounds. Only the closed support of the sampler must fit inside the tube. No quantum state is inferred.
+
+**[What can timelike sampling tell us about one light ray?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/energy/boosts.md?plain=1#L1)** · L · GPT
+
+Two sharp square-root thresholds govern transfer from timelike samples to null averages. Variation along the other null coordinate. Classical conserved tensors subject to numerical sampling inequalities.
+
+**[How many energy moments must vanish?](https://github.com/zh3nggg/grail-spacetime/blob/61a4ff1e5a16eec21c9e6a34cba51a8d5f85046b/projects/energy/decay.md?plain=1#L1)** · L · GPT
+
+Sharp decay thresholds determine the guaranteed vanishing range of energy moments. Conserved Minkowski tensors. Support, velocity stability and the distinction between timelike and null lines matter.
 
 [Back to FORGE](README.md)
