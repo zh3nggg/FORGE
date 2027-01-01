@@ -15,11 +15,15 @@ A guide describes a research question. Only results with a published source appe
 
 ## Published results
 
-All 19 summaries currently lead to [TROIKA](https://github.com/zh3nggg/troika-three-body). Each statement links to the source used for this edition. The project guides track subsequent work. See the [claims register](https://github.com/zh3nggg/troika-three-body/blob/e6777c97c94d5baaf3de8608e3487625ae07533e/STATUS.md), [revision history](https://github.com/zh3nggg/troika-three-body/blob/main/HISTORY.md) and [corrections](https://github.com/zh3nggg/troika-three-body/blob/main/CORRECTIONS.md).
+The 20 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** means a required adaptation of those hypotheses remains to be proved in full. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
-### [Oscillation at every eccentricity](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov/guide.md)
+### [TROIKA](https://github.com/zh3nggg/troika-three-body)
+
+[Research map](https://zh3nggg.github.io/troika-three-body/#research/dimension) · [Lean imports](https://zh3nggg.github.io/troika-three-body/#lean/ThreeBody.SitnikovSize.Local) · [Claims register](https://github.com/zh3nggg/troika-three-body/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/troika-three-body/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/troika-three-body/blob/main/CORRECTIONS.md)
+
+#### [Oscillation at every eccentricity](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov/guide.md)
 
 Which motions can occur for every elliptic orbit of the primaries?
 
@@ -39,7 +43,7 @@ Adding a delay far out on a return map can leave oscillatory speeds at every dat
 
 A different area-preserving modification near infinity produces an oscillatory set of positive area. The control is on displacement in specified coordinates, with no derivative bound.
 
-### [Geometry and physical time](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov-geometry/guide.md)
+#### [Geometry and physical time](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov-geometry/guide.md)
 
 How much freedom is left after prescribing location or time spent on excursions?
 
@@ -67,7 +71,7 @@ The four directed escape classes, bounded motion and oscillation share one front
 
 Near critical speed at each fixed launch date, the bounded speeds on both frontiers have dimension greater than 3/5. The first excursion can be arbitrarily high, with a uniform height cap after the first return.
 
-### [Final motions and scattering](https://github.com/zh3nggg/troika-three-body/blob/main/projects/general-primaries/guide.md)
+#### [Final motions and scattering](https://github.com/zh3nggg/troika-three-body/blob/main/projects/general-primaries/guide.md)
 
 Which pairs of past and future motions persist across models?
 
@@ -108,5 +112,17 @@ For arbitrary positive masses and sufficiently large angular momentum at fixed n
 Equivariance over the Hopf fibration forces each nonconstant Fourier coefficient to vanish somewhere. The point of vanishing can depend on the harmonic.
 
 The statements on modified return maps do not settle the measure problem for the original differential equation. The five external assumptions of the planar three-body argument remain essential.
+
+### [MATCH](https://github.com/zh3nggg/match-combinatorics)
+
+[Research map](https://zh3nggg.github.io/match-combinatorics/#research/lists) · [Claims register](https://github.com/zh3nggg/match-combinatorics/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/match-combinatorics/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/match-combinatorics/blob/main/CORRECTIONS.md)
+
+#### [Prescribed data on cycles](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/cyclic-assignments/guide.md)
+
+Which lists of distances, sums or colours can occur together?
+
+**[Signed counts and two-distance lists](https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L53-L63)** · P · GPT
+
+With three or five positions left vacant in an odd cyclic group, a divisor test decides whether every choice of starting lists of size at least 2k − 1 admits a matching of k labelled pairs at up to two distances. A separate theorem gives a sharp congruence for a signed count at odd prime powers.
 
 [Back to FORGE](README.md)

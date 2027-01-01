@@ -46,6 +46,6 @@ Corrections, overlooked references, and more elegant proofs are especially welco
 
 [![FORGE research families and map](overview.svg)](RESULTS.md)
 
-[Read the results on GitHub](RESULTS.md) or [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Source links open the corresponding project.
+[Read the results on GitHub](RESULTS.md) or [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Choose a published family above the graph to switch maps. Unnamed points are local to each map. Source links open the corresponding project.
 
-The map is adapted from [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/e6777c97c94d5baaf3de8608e3487625ae07533e/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The viewer uses [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/e6777c97c94d5baaf3de8608e3487625ae07533e/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
