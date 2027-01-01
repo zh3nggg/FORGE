@@ -15,7 +15,7 @@ A guide describes a research question. Only results with a published source appe
 
 ## Published results
 
-The 35 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 36 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -159,13 +159,17 @@ The statements on modified return maps do not settle the measure problem for the
 
 ### [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra)
 
-[Research map](https://zh3nggg.github.io/prism-geometry-and-spectra/#research/containers) · [Lean imports](https://zh3nggg.github.io/prism-geometry-and-spectra/#lean/Prism.ContainerProof) · [Claims register](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/CORRECTIONS.md)
+[Research map](https://zh3nggg.github.io/prism-geometry-and-spectra/#research/cylinders) · [Lean imports](https://zh3nggg.github.io/prism-geometry-and-spectra/#lean/Gpt.FlatDomainRiseCap) · [Claims register](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/CORRECTIONS.md)
 
 #### [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md)
 
 When do flat surfaces and the plane have the same low spectral data for optimisation?
 
-**[Simultaneous spectral comparison on flat manifolds](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/4a03644c3ca5d579db8565cd3485ba06c0c691a8/projects/flat-domains/flat-containers.md?plain=1#L31-L42)** · P · GPT
+**[Full spectra of weak minimizers on flat cylinders](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/86c7ef48b910e48df5e0bf6225a57857395345f9/projects/flat-domains/cylinders.md?plain=1#L54-L83)** · L · GPT
+
+For area V and circumference P with P² ≥ 21Vn, a single planar replacement improves or preserves the first dn Dirichlet levels for every rank d and every ambient unitary holonomy. If no competitor strictly lowers every tested level in a nonempty subfamily, a slit opens the domain without changing even the untested higher levels. The same full profiles occur in a fixed square.
+
+**[Simultaneous spectral comparison on flat manifolds](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/86c7ef48b910e48df5e0bf6225a57857395345f9/projects/flat-domains/flat-containers.md?plain=1#L31-L42)** · P · GPT
 
 In dimension D ≥ 2, one replacement of a given volume fits inside a cube and has no larger Dirichlet eigenvalue at any of the first k indices. For a flat unitary bundle of rank d, the required side grows at most as ⌈k/d⌉^((D−1)/D) at fixed volume. The comparison extends to complete flat manifolds with sufficiently large injectivity radius. The Lean supplement checks selected implications.
 
