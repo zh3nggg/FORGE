@@ -48,4 +48,4 @@ Corrections, overlooked references, and more elegant proofs are especially welco
 
 [Read the results on GitHub](RESULTS.md) or [download the single HTML file](https://github.com/zh3nggg/FORGE/raw/refs/heads/main/index.html) and open it in a browser to rotate the maps, follow Lean imports and filter the summaries. The file works offline. Source links open the corresponding project.
 
-The map is adapted from [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/628d0d216939e9dd36e6a20f733a7ccc200ab0f7/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The map is adapted from [TROIKA](https://github.com/zh3nggg/troika-three-body/tree/e6777c97c94d5baaf3de8608e3487625ae07533e/docs) by zh3nggg under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
