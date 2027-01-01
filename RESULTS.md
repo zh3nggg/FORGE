@@ -7,7 +7,7 @@
 | Family | Field | Project guides |
 |---|---|---|
 | [**TROIKA**](https://github.com/zh3nggg/troika-three-body) | Three-body dynamics | [Oscillation at every eccentricity](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov/guide.md) · [Geometry and physical time](https://github.com/zh3nggg/troika-three-body/blob/main/projects/sitnikov-geometry/guide.md) · [Final motions and scattering](https://github.com/zh3nggg/troika-three-body/blob/main/projects/general-primaries/guide.md) |
-| [**PRISM**](https://github.com/zh3nggg/prism-geometry-and-spectra) | Geometry and spectra | [Area spectra and inverse problems](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/area-spectrum/guide.md) · [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md) · [Periodic orbits and common contacts](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/periodic-orbits/guide.md) · [Convex interpolation](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/convex-interpolation/guide.md) · [Counting modes](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/mode-counts/guide.md) |
+| [**PRISM**](https://github.com/zh3nggg/prism-geometry-and-spectra) | Geometry and spectra | [Yang inequalities](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/yang-inequalities/guide.md) · [Area spectra and inverse problems](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/area-spectrum/guide.md) · [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md) · [Periodic orbits and common contacts](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/periodic-orbits/guide.md) · [Convex interpolation](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/convex-interpolation/guide.md) · [Counting modes](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/mode-counts/guide.md) |
 | [**ODDS**](https://github.com/zh3nggg/odds-information) | Probability and information | [Extremal posterior distributions](https://github.com/zh3nggg/odds-information/blob/main/projects/information/guide.md) |
 | [**MATCH**](https://github.com/zh3nggg/match-combinatorics) | Discrete mathematics | [Prescribed data on cycles](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/cyclic-assignments/guide.md) · [Rank and the cost of exchange](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/rank-and-cost/guide.md) |
 
@@ -15,7 +15,7 @@ A guide describes a research question. Only results with a published source appe
 
 ## Published results
 
-The 36 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 38 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -159,17 +159,29 @@ The statements on modified return maps do not settle the measure problem for the
 
 ### [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra)
 
-[Research map](https://zh3nggg.github.io/prism-geometry-and-spectra/#research/cylinders) · [Lean imports](https://zh3nggg.github.io/prism-geometry-and-spectra/#lean/Gpt.FlatDomainRiseCap) · [Claims register](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/CORRECTIONS.md)
+[Research map](https://zh3nggg.github.io/prism-geometry-and-spectra/#research/yang-ladder) · [Lean imports](https://zh3nggg.github.io/prism-geometry-and-spectra/#lean/Gpt.YangDimensionDigits) · [Claims register](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/CORRECTIONS.md)
+
+#### [Yang inequalities](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/yang-inequalities/guide.md)
+
+How much spectral growth can a sequence of quadratic inequalities permit?
+
+**[A critical dimension for optimal growth under Yang’s inequalities](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/09890d3212f37f538875ec404257bfb992bbe388/projects/yang-inequalities/extremal.md?plain=1#L34-L55)** · L · GPT
+
+For every real dimension d > 0 the best limiting coefficient of a normalized feasible sequence has a unique maximizer. Always taking the larger root is optimal precisely when d ≤ 4. In higher dimensions one strict step can do better. Maximizing each rank separately raises the limit by an exact factor. In dimension five an integer certificate gives 1.48716097 < K < 1.48716668 for the best single sequence.
 
 #### [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md)
 
 When do flat surfaces and the plane have the same low spectral data for optimisation?
 
-**[Full spectra of weak minimizers on flat cylinders](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/86c7ef48b910e48df5e0bf6225a57857395345f9/projects/flat-domains/cylinders.md?plain=1#L54-L83)** · L · GPT
+**[A different unitary phase at every rank](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/09890d3212f37f538875ec404257bfb992bbe388/projects/flat-domains/phases.md?plain=1#L15-L56)** · L · GPT
+
+For an open set of area V on a flat cylinder of circumference P, take a fresh minimum over phases at each spectral index. Assuming four explicit planar estimates and P² ≥ 10πV, this profile satisfies a discrete Weyl comparison for every Riesz order ≥ 0.97. Long runs of individual inequalities work simultaneously for all choices of ambient unitary twists. The theorem leaves gaps between these runs.
+
+**[Full spectra of weak minimizers on flat cylinders](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/09890d3212f37f538875ec404257bfb992bbe388/projects/flat-domains/cylinders.md?plain=1#L54-L83)** · L · GPT
 
 For area V and circumference P with P² ≥ 21Vn, a single planar replacement improves or preserves the first dn Dirichlet levels for every rank d and every ambient unitary holonomy. If no competitor strictly lowers every tested level in a nonempty subfamily, a slit opens the domain without changing even the untested higher levels. The same full profiles occur in a fixed square.
 
-**[Simultaneous spectral comparison on flat manifolds](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/86c7ef48b910e48df5e0bf6225a57857395345f9/projects/flat-domains/flat-containers.md?plain=1#L31-L42)** · P · GPT
+**[Simultaneous spectral comparison on flat manifolds](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/09890d3212f37f538875ec404257bfb992bbe388/projects/flat-domains/flat-containers.md?plain=1#L31-L42)** · P · GPT
 
 In dimension D ≥ 2, one replacement of a given volume fits inside a cube and has no larger Dirichlet eigenvalue at any of the first k indices. For a flat unitary bundle of rank d, the required side grows at most as ⌈k/d⌉^((D−1)/D) at fixed volume. The comparison extends to complete flat manifolds with sufficiently large injectivity radius. The Lean supplement checks selected implications.
 
