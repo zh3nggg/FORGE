@@ -10,12 +10,13 @@
 | [**PRISM**](https://github.com/zh3nggg/prism-geometry-and-spectra) | Geometry and spectra | [Yang inequalities](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/yang-inequalities/guide.md) · [Area spectra and inverse problems](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/area-spectrum/guide.md) · [Spectral comparison on flat domains](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/flat-domains/guide.md) · [Periodic orbits and common contacts](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/periodic-orbits/guide.md) · [Convex interpolation](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/convex-interpolation/guide.md) · [Counting modes](https://github.com/zh3nggg/prism-geometry-and-spectra/blob/main/projects/mode-counts/guide.md) |
 | [**ODDS**](https://github.com/zh3nggg/odds-information) | Probability and information | [Extremal posterior distributions](https://github.com/zh3nggg/odds-information/blob/main/projects/information/guide.md) |
 | [**MATCH**](https://github.com/zh3nggg/match-combinatorics) | Discrete mathematics | [Prescribed data on cycles](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/cyclic-assignments/guide.md) · [Rank and the cost of exchange](https://github.com/zh3nggg/match-combinatorics/blob/main/projects/rank-and-cost/guide.md) |
+| [**GRAIL**](https://github.com/zh3nggg/grail-spacetime) | Gravitation | [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/projects/plane-waves/order.md) |
 
 A guide describes a research question. Only results with a published source appear below. The summaries within each project follow their research assessment, highest first. Verification is listed separately.
 
 ## Published results
 
-The 38 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 39 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -216,5 +217,17 @@ Which lists of distances, sums or colours can occur together?
 **[Signed counts and two-distance lists](https://github.com/zh3nggg/match-combinatorics/blob/88158d275ac978611c6fd7861fa903926b7f3ef4/projects/cyclic-assignments/signed-counts.md?plain=1#L53-L63)** · P · GPT
 
 With three or five positions left vacant in an odd cyclic group, a divisor test decides whether every choice of starting lists of size at least 2k − 1 admits a matching of k labelled pairs at up to two distances. A separate theorem gives a sharp congruence for a signed count at odd prime powers.
+
+### [GRAIL](https://github.com/zh3nggg/grail-spacetime)
+
+[Research map](https://zh3nggg.github.io/grail-spacetime/#research/order) · [Lean imports](https://zh3nggg.github.io/grail-spacetime/#lean/Grail.Order.Rigidity) · [Claims register](https://github.com/zh3nggg/grail-spacetime/blob/main/STATUS.md) · [History](https://github.com/zh3nggg/grail-spacetime/blob/main/HISTORY.md) · [Corrections](https://github.com/zh3nggg/grail-spacetime/blob/main/CORRECTIONS.md)
+
+#### [Plane waves](https://github.com/zh3nggg/grail-spacetime/blob/main/projects/plane-waves/order.md)
+
+Does causal order on complete sheets determine the metric?
+
+**[Can three sheets determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/23172018b6f9bff02620917c7fffd69eec191733/projects/plane-waves/order.md?plain=1#L1)** · L · GPT
+
+In n transverse dimensions, a causal-order isomorphism on a calibrated array of n + 1 complete sheets extends uniquely to a spacetime isometry. Three sheets suffice in four dimensions. The comparisons are exact.
 
 [Back to FORGE](README.md)

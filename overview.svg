@@ -1,28 +1,32 @@
 <svg width="1450" height="494" viewBox="0 0 1450 494" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name detail">
 <title id="name">FORGE · Four research families</title>
-<desc id="detail">TROIKA, PRISM, ODDS and MATCH. The research map is adapted from TROIKA by zh3nggg, CC BY 4.0.</desc>
+<desc id="detail">TROIKA, PRISM, ODDS, MATCH and GRAIL. The research map is adapted from TROIKA by zh3nggg, CC BY 4.0.</desc>
 <defs><radialGradient id="depth" cy="48%" cx="70%" r="65%"><stop stop-color="#214552"/><stop offset="1" stop-color="#102838"/></radialGradient><clipPath id="frame"><rect x="600" y="12" width="837" height="470" rx="8"/></clipPath></defs>
 <rect width="1450" height="494" fill="url(#depth)" rx="16"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="54" y="68" font-size="24" letter-spacing="3.3" font-weight="600" fill="#c6dadd">RESEARCH FAMILIES</text>
 <text x="646" y="68" font-size="24" letter-spacing="3.3" font-weight="600" fill="#c6dadd">RESEARCH MAP</text>
 <path d="M578 43V450" stroke="#446170" stroke-width="1.5"/>
-<g transform="translate(52 117)" color="#79d4bb">
+<g transform="translate(52 110)" color="#79d4bb">
 <g transform="scale(1.09)" fill="none" stroke="#79d4bb" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="27" cy="24" rx="26" ry="10" transform="rotate(-32 27 24)"/><ellipse cx="27" cy="24" rx="25" ry="10" transform="rotate(58 27 24)"/><circle cx="27" cy="24" r="4" fill="#79d4bb"/><circle cx="7" cy="29" r="2.8" fill="#79d4bb"/><circle cx="43" cy="5" r="2.4" fill="#79d4bb"/></g>
 <text x="96" y="19" font-size="30" fill="#fff" letter-spacing="2" font-weight="650">TROIKA</text>
 <text x="96" y="54" font-size="26" fill="#c7d8e0">Three-body dynamics</text></g>
-<g transform="translate(52 207)" color="#f49d7d">
+<g transform="translate(52 186)" color="#f49d7d">
 <g transform="scale(1.09)" fill="none" stroke="#f49d7d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 35 26 3 48 35Z M15 44 36 13 55 44Z"/><path d="M0 26 18 26 49 14M18 26 54 28M18 26 52 39" stroke-width="1.5"/><circle cx="18" cy="26" r="2.8" fill="#f49d7d"/></g>
 <text x="96" y="19" font-size="30" fill="#fff" letter-spacing="2" font-weight="650">PRISM</text>
 <text x="96" y="54" font-size="26" fill="#c7d8e0">Geometry and spectra</text></g>
-<g transform="translate(52 297)" color="#b7bfff">
+<g transform="translate(52 262)" color="#b7bfff">
 <g transform="scale(1.09)" fill="none" stroke="#b7bfff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 39H53M4 37C10 37 10 5 19 5S29 37 42 37M13 37C24 37 25 15 35 15S45 37 54 37"/><path d="M19 5V38M35 15V38" stroke-dasharray="3 3"/><circle cx="19" cy="5" r="2.6" fill="#b7bfff"/><circle cx="35" cy="15" r="2.6" fill="#b7bfff"/></g>
 <text x="96" y="19" font-size="30" fill="#fff" letter-spacing="2" font-weight="650">ODDS</text>
 <text x="96" y="54" font-size="26" fill="#c7d8e0">Probability and information</text></g>
-<g transform="translate(52 387)" color="#eec177">
+<g transform="translate(52 338)" color="#eec177">
 <g transform="scale(1.09)" fill="none" stroke="#eec177" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6 39 18L8 42M8 24 47 6M8 6 47 42M8 42 47 6"/><circle cx="8" cy="6" r="3.6" fill="white"/><circle cx="47" cy="6" r="3.6" fill="white"/><circle cx="8" cy="24" r="3.6" fill="white"/><circle cx="47" cy="24" r="3.6" fill="white"/><circle cx="8" cy="42" r="3.6" fill="white"/><circle cx="47" cy="42" r="3.6" fill="white"/></g>
 <text x="96" y="19" font-size="30" fill="#fff" letter-spacing="2" font-weight="650">MATCH</text>
 <text x="96" y="54" font-size="26" fill="#c7d8e0">Discrete mathematics</text></g>
+<g transform="translate(52 414)" color="#c6abe5">
+<g transform="scale(1.09)" fill="none" stroke="#c6abe5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M25 25C22 23 22 18 26 17C35 14 42 23 38 31C32 45 12 41 8 25C3 6 36 -4 49 14M15 42C25 48 48 45 52 24"/><circle cx="27" cy="24" r="3" fill="#c6abe5"/></g>
+<text x="96" y="19" font-size="30" fill="#fff" letter-spacing="2" font-weight="650">GRAIL</text>
+<text x="96" y="54" font-size="26" fill="#c7d8e0">Gravitation</text></g>
 </g>
 <g clip-path="url(#frame)"><g transform="translate(585 1) scale(1.02)"><g opacity="0.69"><path d="M408.5 203.9L400.2 244.5" stroke="#93b7c8" stroke-width="2.6" stroke-dasharray="9 7"/><path d="M400.2 244.5l4.6 -6.2l-6.3 -1.3Z" fill="#93b7c8"/></g>
 <g opacity="0.69"><path d="M391.5 254.2L356 259.1" stroke="#93b7c8" stroke-width="2.6" /><path d="M356 259.1l7.4 2.2l-0.9 -6.4Z" fill="#93b7c8"/></g>

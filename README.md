@@ -2,7 +2,7 @@
 
 *Formalization, Open Research and Generative Exploration*
 
-**[Results by project](RESULTS.md)** · **[Interactive overview](https://zh3nggg.github.io/FORGE/)** · [TROIKA](https://github.com/zh3nggg/troika-three-body) · [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra) · [ODDS](https://github.com/zh3nggg/odds-information) · [MATCH](https://github.com/zh3nggg/match-combinatorics)
+**[Results by project](RESULTS.md)** · **[Interactive overview](https://zh3nggg.github.io/FORGE/)** · [TROIKA](https://github.com/zh3nggg/troika-three-body) · [PRISM](https://github.com/zh3nggg/prism-geometry-and-spectra) · [ODDS](https://github.com/zh3nggg/odds-information) · [MATCH](https://github.com/zh3nggg/match-combinatorics) · [GRAIL](https://github.com/zh3nggg/grail-spacetime)
 
 This is a collection of mathematical work carried out using the leftover quota from my Claude and ChatGPT subscriptions. Problems are selected through a rigorous process of personal whim, with occasional lapses in mathematical taste.
 
