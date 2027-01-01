@@ -16,7 +16,7 @@ A guide describes a research question. Only results with a published source appe
 
 ## Published results
 
-The 47 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
+The 48 summaries link to fixed revisions. Each project guide tracks subsequent work, including corrections. Different statements from one article can have separate entries.
 
 **L** denotes a Lean-checked theorem, **P** a written proof read by an AI referee and **C** a conclusion conditional on listed external hypotheses. **C\*** marks reliance on a reformulation or extension of earlier estimates. The relevant extension still requires a proof. Claude and GPT identify recorded AI assistance under human direction. These results have had no external peer review.
 
@@ -226,11 +226,11 @@ With three or five positions left vacant in an odd cyclic group, a divisor test 
 
 Does causal order on complete sheets determine the metric?
 
-**[Can three sheets determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/plane-waves/order.md?plain=1#L1)** · L · GPT
+**[Can three sheets determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/plane-waves/order.md?plain=1#L1)** · L · GPT
 
 In n transverse dimensions, a causal-order isomorphism on a calibrated array of n + 1 complete sheets extends uniquely to a spacetime isometry. Three sheets suffice in four dimensions. The comparisons are exact.
 
-**[How many emitters determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/plane-waves/arrays.md?plain=1#L1)** · L · GPT
+**[How many emitters determine a plane wave?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/plane-waves/arrays.md?plain=1#L1)** · L · GPT
 
 Five suitably placed lines distinguish plane waves with critical error powers seven and five. Dense emission phases and protocol-dependent matching. Critical errors allow ambiguity.
 
@@ -238,35 +238,39 @@ Five suitably placed lines distinguish plane waves with critical error powers se
 
 When do sampled data force focusing or determine shear?
 
-**[Which endpoint samples force focusing?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/optics/sampling.md?plain=1#L1)** · L · GPT
+**[Which endpoint samples force focusing?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/optics/sampling.md?plain=1#L1)** · L · GPT
 
 A two-sided covering test characterises when sampled trace integrals force focusing. Continuous nonzero symmetric tidal fields. A local bound on the negative trace changes the covering criterion.
 
-**[Which sampled eigenvalues force conjugate points?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/optics/ranks.md?plain=1#L1)** · L · GPT
+**[Which sampled eigenvalues force conjugate points?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/optics/ranks.md?plain=1#L1)** · L · GPT
 
 A classification by spectral rank and six types of control determines when sampled data force conjugate points. Rank counts multiplicity in decreasing order. The weak threshold retains the common-kernel condition.
 
-**[How much shear can a short window hide?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/optics/windows.md?plain=1#L1)** · L · GPT
+**[How much shear can a short window hide?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/optics/windows.md?plain=1#L1)** · L · GPT
 
 For a common-vertex vacuum beam with all long windows tested, the least witness size is the largest odd integer at most ⌈A⌉ + 2 when 0 < η < 1. It is two when η is zero or one. Here A ≥ 3 is the span in minimum window lengths. Interior marks and the stated intensity bound are required.
+
+**[Which changes of affine origin can hide a negative spectrum?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/optics/origins.md?plain=1#L1)** · L · GPT
+
+Without conjugate points, the sets of affine origins giving a strictly positive lower limit at a fixed spectral rank are exactly the Fσ null sets. A single schedule suffices for all constructions. The smooth plane waves violate the null energy condition on an open slab.
 
 #### [Averaged energy](https://github.com/zh3nggg/grail-spacetime/blob/main/README.md#averaged-energy)
 
 What do timelike observers constrain along light rays?
 
-**[What can timelike observers recover from a conserved shell?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/energy/shells.md?plain=1#L1)** · L · GPT
+**[What can timelike observers recover from a conserved shell?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/energy/shells.md?plain=1#L1)** · L · GPT
 
 Sharp shell growth costs and recovery from six velocities, or five in the trace-free class. Fixed-thickness shells in the stated class. Recovery uses unbounded orders with prescribed shifts and all parallel lines for each velocity.
 
-**[How fast may a tube around a light ray narrow?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/energy/tubes.md?plain=1#L1)** · L · GPT
+**[How fast may a tube around a light ray narrow?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/energy/tubes.md?plain=1#L1)** · L · GPT
 
 In a fixed Brinkmann chart the aperture admits a sharp two-point test for forcing focusing on the generic axis. For positive, even, nonincreasing widths the criterion is unbounded R²W(R). The Einstein source obeys one of two stipulated timelike sampling bounds. Only the closed support of the sampler must fit inside the tube. No quantum state is inferred.
 
-**[What can timelike sampling tell us about one light ray?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/energy/boosts.md?plain=1#L1)** · L · GPT
+**[What can timelike sampling tell us about one light ray?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/energy/boosts.md?plain=1#L1)** · L · GPT
 
 Two sharp square-root thresholds govern transfer from timelike samples to null averages. Variation along the other null coordinate. Classical conserved tensors subject to numerical sampling inequalities.
 
-**[How many energy moments must vanish?](https://github.com/zh3nggg/grail-spacetime/blob/122d06b2b13bfcf00ec11e7ee9bd376426932242/projects/energy/decay.md?plain=1#L1)** · L · GPT
+**[How many energy moments must vanish?](https://github.com/zh3nggg/grail-spacetime/blob/b3484379aafe9faf17c245ccd24d4f7cb4ad5156/projects/energy/decay.md?plain=1#L1)** · L · GPT
 
 Sharp decay thresholds determine the guaranteed vanishing range of energy moments. Conserved Minkowski tensors. Support, velocity stability and the distinction between timelike and null lines matter.
 
